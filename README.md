@@ -1,57 +1,58 @@
-# DecodeLabs Project 1: Number Guessing Game 🎯
+# DecodeLabs Projects Repository 🎯
 
-A sleek, console-based Java game where players guess a randomly generated number within a configured range. It keeps track of round stats, score percentages, and awards a final rank grade.
-
----
-
-## 🌟 Key Features
-
-- **Random Number Generation**: Dynamically generates a random number in the range `1` to `100` using standard Java utilities.
-- **Smart Feedback**: Guides the user by indicating if their guess is too high or too low.
-- **Attempt Limits**: Implements a maximum attempt threshold per round to add excitement.
-- **Input Validation**: Safely handles non-integer entries and out-of-range guesses without losing attempts.
-- **Multi-Round Play**: Allows users to play multiple rounds in one session.
-- **Score Tracking & Grading**: Displays statistics at the end of the session, including total rounds, rounds won/lost, average attempts per won round, and a grading summary (S, A, B, C, D).
+Welcome to the **DecodeLabs** projects repository! This repository contains a collection of interactive, console-based Java applications.
 
 ---
 
-## 🚀 How to Run
+## 📁 Repository Projects
 
-Ensure you have the Java SE Development Kit (JDK) installed.
+### Project 1: Number Guessing Game 🎲
+A game where players guess a randomly generated number within a configured range, featuring attempts limits and performance statistics.
+* **File:** [NumberGame.java](file:///c:/Users/ACER/OneDrive/Documents/decodelabs/NumberGame.java)
+* **Status:** Complete (on `main` branch)
 
-### 1. Compile the program
-Run this command in your terminal:
+### Project 2: Student Grade Calculator 📊
+An application that takes marks (out of 100) for multiple subjects, computes the total marks, calculates the average percentage, and assigns grades and GPA based on performance.
+* **File:** [StudentGradeCalculator.java](file:///c:/Users/ACER/OneDrive/Documents/decodelabs/StudentGradeCalculator.java)
+* **Status:** Complete (on `student-grade-calculator` branch)
+
+---
+
+## 🚀 How to Compile and Run
+
+Make sure you have Java Development Kit (JDK) installed.
+
+### Project 1: Number Guessing Game
+Compile the project:
 ```bash
 javac NumberGame.java
 ```
-
-### 2. Run the program
-Execute the compiled class:
+Run the game:
 ```bash
 java NumberGame
 ```
 
----
-
-## ⚙️ Game Configurations
-
-You can modify game settings directly at the top of the [NumberGame.java](file:///c:/Users/ACER/OneDrive/Documents/decodelabs/NumberGame.java) file:
-```java
-static final int MIN_NUMBER    = 1;
-static final int MAX_NUMBER    = 100;
-static final int MAX_ATTEMPTS  = 7;
+### Project 2: Student Grade Calculator
+Compile the calculator:
+```bash
+javac StudentGradeCalculator.java
+```
+Run the calculator:
+```bash
+java StudentGradeCalculator
 ```
 
 ---
 
-## 🏆 Rank Table
+## 🛠️ Project 2 Specifications & Grading
 
-Your performance is graded at the end of all rounds based on the win rate:
+The Student Grade Calculator assigns letter grades and GPAs based on the average percentage across all entered subjects:
 
-| Win Percentage | Grade | Description |
-| :--- | :---: | :--- |
-| **100%** | **S** | Perfect! 🌟 |
-| **75% - 99%** | **A** | Excellent! 🥇 |
-| **50% - 74%** | **B** | Good job! 👍 |
-| **25% - 49%** | **C** | Keep going 💪 |
-| **0% - 24%** | **D** | Practice more 📚 |
+| Average Percentage | Grade | GPA / 4.0 | Remarks |
+| :--- | :---: | :---: | :--- |
+| **90% - 100%** | **A+** | **4.0** | Outstanding 🌟 |
+| **80% - 89%** | **A** | **3.5** | Excellent 🥇 |
+| **70% - 79%** | **B** | **3.0** | Very Good 👍 |
+| **60% - 69%** | **C** | **2.5** | Good 🙂 |
+| **50% - 59%** | **D** | **2.0** | Satisfactory 📖 |
+| **Below 50%** | **F** | **0.0** | Fail ❌ |
